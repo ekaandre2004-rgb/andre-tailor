@@ -6,11 +6,11 @@
 <title>Andre Tailor — Jahit Elegan, Pas di Badan</title>
 <meta name="description" content="Andre Tailor: kebaya, baju dinas, kemeja, celana panjang & pendek. Booking via WhatsApp, buka 07.00–22.00.">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#21312a;background:#f7f2e7;line-height:1.6}
-a{color:inherit;text-decoration:none}.wrap{max-width:1080px;margin:auto;padding:0 20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}body{margin:0;overflow-x:clip;max-width:100%;font-family:Georgia,'Times New Roman',serif;color:#21312a;background:#f7f2e7;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:100%;max-width:1080px;margin:auto;padding:0 20px}
 header{position:sticky;top:0;z-index:10;background:rgba(20,43,34,.96);color:#f3e7cf}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px}.logo{font-size:24px;letter-spacing:2px;font-weight:700}.logo span{color:#c9a45c}
-.nav nav{display:flex;gap:16px;font-family:Arial,sans-serif;font-size:14px}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:14px 0;gap:8px 16px;min-width:0}.logo{font-size:clamp(19px,3vw,24px);letter-spacing:2px;font-weight:700;white-space:nowrap;min-width:0}.logo span{color:#c9a45c}
+.nav nav{display:flex;flex-wrap:wrap;gap:8px 16px;font-family:Arial,sans-serif;font-size:14px;min-width:0}.nav nav a{white-space:nowrap}
 .hero{background:linear-gradient(150deg,#142b22 55%,#315c46);color:#f7f2e7;padding:72px 0 64px;text-align:center}
 .eyebrow{letter-spacing:4px;text-transform:uppercase;color:#c9a45c;font-family:Arial,sans-serif;font-size:12px}
 h1{font-size:clamp(38px,9vw,68px);line-height:1.05;margin:14px 0}h1 em{color:#c9a45c}
@@ -20,7 +20,7 @@ h1{font-size:clamp(38px,9vw,68px);line-height:1.05;margin:14px 0}h1 em{color:#c9
 .info{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px;font-family:Arial,sans-serif;font-size:14px}
 .info span{border:1px solid rgba(201,164,92,.6);border-radius:999px;padding:7px 14px}
 section{padding:60px 0}h2{font-size:clamp(28px,6vw,40px);text-align:center;margin:0 0 8px}.sub{text-align:center;color:#5b6b60;max-width:600px;margin:0 auto 36px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px}.grid>*{min-width:0}
 .card{background:#fffdf8;border:1px solid #e5d9bd;border-top:4px solid #c9a45c;border-radius:16px;padding:26px;box-shadow:0 8px 24px rgba(20,43,34,.07)}
 .icon{font-size:36px}.card h3{margin:10px 0 6px;font-size:22px}.card p{color:#5b6b60;margin:0 0 16px;font-size:15px}
 .price{font-size:24px;font-weight:700;color:#142b22}.tag{display:inline-block;background:#f0e3c2;color:#7a5c17;font-family:Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin-left:8px}
@@ -29,12 +29,13 @@ section{padding:60px 0}h2{font-size:clamp(28px,6vw,40px);text-align:center;margi
 .booking{background:#142b22;color:#f7f2e7}.booking .sub{color:#cfc4a8}
 form{max-width:560px;margin:auto;background:#fffdf8;color:#21312a;border-radius:18px;padding:28px;display:grid;gap:16px}
 label{font-family:Arial,sans-serif;font-size:14px;font-weight:700;display:grid;gap:6px}
-input,select,textarea{width:100%;padding:13px;border:1px solid #cbbd97;border-radius:10px;font-size:16px;font-family:Arial,sans-serif;background:#fff}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}form .btn{width:100%;background:#25d366;color:#0b2e1a}
+input,select,textarea{width:100%;min-width:0;max-width:100%;padding:13px;border:1px solid #cbbd97;border-radius:10px;font-size:16px;font-family:Arial,sans-serif;background:#fff}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.row>*{min-width:0}form .btn{width:100%;background:#25d366;color:#0b2e1a}
 .small{font-size:13px;color:#5b6b60;text-align:center;margin:0}
+.privacy{font-size:13.5px;line-height:1.55;color:#3d4f44;background:#f7f2e7;border:1px solid #e5d9bd;border-radius:10px;padding:12px 14px;margin:0;font-family:Arial,sans-serif}
 footer{background:#0e2018;color:#cfc4a8;text-align:center;padding:36px 20px;font-family:Arial,sans-serif;font-size:14px}
-.wa-float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#0b2e1a;font-family:Arial,sans-serif;font-weight:700;padding:14px 20px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.25);z-index:20}
-@media(max-width:560px){.nav nav a:not(:last-child){display:none}.btn.ghost{margin:10px 0 0}.row{grid-template-columns:1fr}}
+.wa-float{position:fixed;right:18px;bottom:18px;max-width:calc(100vw - 36px);white-space:nowrap;background:#25d366;color:#0b2e1a;font-family:Arial,sans-serif;font-weight:700;padding:14px 20px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.25);z-index:20}
+@media(max-width:560px){.nav nav a:not(:last-child){display:none}.btn.ghost{margin:10px 0 0}.row{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -48,6 +49,7 @@ footer{background:#0e2018;color:#cfc4a8;text-align:center;padding:36px 20px;font
 <label>Layanan<select id="layanan" required></select></label>
 <div class="row"><label>Tanggal<input id="tanggal" required type="date"></label><label>Jam<input id="jam" required type="time" min="07:00" max="22:00"></label></div>
 <label>Catatan (opsional)<textarea id="catatan" rows="3" placeholder="Contoh: bawa bahan sendiri, model slim fit"></textarea></label>
+<p class="privacy">Dengan mengirim formulir ini, kamu setuju nama dan nomor WhatsApp kamu disimpan Andre Tailor hanya untuk keperluan booking dan dihubungi soal pesananmu. Data tidak dibagikan ke pihak lain untuk pemasaran. Kamu bisa minta data kamu diubah atau dihapus lewat WhatsApp admin.</p>
 <button class="btn" type="submit">Kirim Booking via WhatsApp</button>
 <p class="small">Tanpa pembayaran online — pembayaran dan detail dibicarakan langsung dengan admin.</p>
 </form></div></section>
